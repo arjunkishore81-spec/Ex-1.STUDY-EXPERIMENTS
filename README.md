@@ -1,4 +1,9 @@
 # 1- STUDY-OF-MICROWAVE-COMPONENTS-AND-INSTRUMENTS
+
+Name: Kishore A
+
+Reg.no.: 212225060126
+
 ## AIM:
 To become familiar with microwave components and instruments available in the laboratory.
 
